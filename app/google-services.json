@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "612010638755",
+    "project_id": "test-app-cb47e",
+    "storage_bucket": "test-app-cb47e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:612010638755:android:35c3b455875e720d322e16",
+        "android_client_info": {
+          "package_name": "com.pranathi.test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6p4lA8lFX2WmN4mvXPSyDdoleJoaxs2M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
