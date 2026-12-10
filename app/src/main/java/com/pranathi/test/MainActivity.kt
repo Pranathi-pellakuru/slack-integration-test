@@ -34,14 +34,10 @@ class MainActivity : ComponentActivity() {
 
 @Composable
 fun Greeting(name: String, modifier: Modifier = Modifier) {
-    Column(modifier = modifier) {
-        Text(text = "Hello $name!")
-        Button(onClick = {
-            throw RuntimeException("Test crash for Crashlytics")
-        }) {
-            Text("Crash the app")
-        }
-    }
+    Text(
+        text = "Hello $name!",
+        modifier = modifier
+    )
 }
 
 @Preview(showBackground = true)

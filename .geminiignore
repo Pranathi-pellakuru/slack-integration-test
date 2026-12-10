@@ -1,0 +1,10 @@
+build/
+**/build/
+.gradle/
+.kotlin/
+.idea/
+.crash-bot/
+.gemini/
+*.apk
+*.aab
+gradle/wrapper/
